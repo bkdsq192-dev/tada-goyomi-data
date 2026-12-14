@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07T11:52",
+ "version": "2026-12-14T11:53",
  "items": [
   {
    "id": "tokyo-2026-10-06-0",
@@ -1190,13 +1190,13 @@
    "lines": [
     "JR"
    ],
-   "target": "誰でも無料（オルセー展は有料）・12/7（月）全館休館・12/21〜1/3は整備と年末年始で休館",
+   "target": "誰でも無料（オルセー展は有料）・12/7（月）全館休館・12/21〜1/3は整備と年末年始で休館（会期は2027/1/11まで・12/10公式で確認）",
    "targets": [
     "all"
    ],
    "apply": "不要",
    "source": "https://www.tobikan.jp/exhibition/",
-   "verified": "2026-12-03"
+   "verified": "2026-12-10"
   },
   {
    "id": "tokyo-2026-10-06-73",
@@ -1356,7 +1356,7 @@
    ],
    "apply": "不要",
    "source": "https://topmuseum.jp/guide/",
-   "verified": "2026-10-06"
+   "verified": "2026-12-10"
   },
   {
    "id": "tokyo-2026-10-06-83",
@@ -1375,7 +1375,7 @@
    ],
    "apply": "不要",
    "source": "https://www.edo-tokyo-museum.or.jp/information/guide/",
-   "verified": "2026-10-06"
+   "verified": "2026-12-10"
   },
   {
    "id": "tokyo-2026-10-06-84",
@@ -1394,7 +1394,7 @@
    ],
    "apply": "不要",
    "source": "https://www.tatemonoen.jp/raien/holiday.php",
-   "verified": "2026-10-06"
+   "verified": "2026-12-10"
   },
   {
    "id": "tokyo-2026-10-06-85",
@@ -1451,7 +1451,7 @@
    ],
    "apply": "不要",
    "source": "https://www.city.adachi.tokyo.jp/hakubutsukan/shisetsu/toshokan/019.html",
-   "verified": "2026-10-06"
+   "verified": "2026-12-10"
   },
   {
    "id": "tokyo-2026-10-06-88",
@@ -2374,7 +2374,7 @@
    "lines": [
     "大江戸線"
    ],
-   "target": "いつでも入室無料（南は第1・第3火曜休室・北は第2・第4月曜休室）",
+   "target": "いつでも入室無料（南は第1・第3火曜休室・北は第2・第4月曜休室）（年末年始12/29〜31・1/2〜3は休室の案内あり・12/10に検索の要約で見ただけ・要確認）",
    "targets": [
     "all"
    ],
@@ -4048,7 +4048,7 @@
    ],
    "apply": "不要",
    "source": "https://www.neribun.or.jp/event/detail_m.cgi?id=202608151786784919",
-   "verified": "2026-12-03"
+   "verified": "2026-12-10"
   },
   {
    "id": "tokyo-2026-10-06-229",
@@ -4582,7 +4582,7 @@
    ],
    "apply": "不要",
    "source": "https://chihiro.jp/tokyo/visit/",
-   "verified": "2026-12-03"
+   "verified": "2026-12-10"
   },
   {
    "id": "tokyo-2026-10-06-257",
@@ -4786,7 +4786,7 @@
    ],
    "apply": "不要",
    "source": "https://yokohama.art.museum/exhibition/202608_collection/",
-   "verified": "2026-11-26"
+   "verified": "2026-12-10"
   },
   {
    "id": "tokyo-2026-10-06-270",
@@ -4808,27 +4808,6 @@
    "apply": "予約不要（10名以上の団体は事前連絡）",
    "source": "https://www.city.yokosuka.kanagawa.jp/8120/bunkazai/chiyogasaki-koukai.html",
    "verified": "2026-11-26"
-  },
-  {
-   "id": "tokyo-2026-10-06-271",
-   "city": "tokyo",
-   "kind": "date",
-   "start": "2026-09-15",
-   "end": "2026-12-27",
-   "area": "南西・足をのばして",
-   "name": "平塚市美術館 ロビー展「中嶋明希展 MY GARDEN」（観覧無料・改修休館の前の最後の展示）",
-   "place": "平塚市",
-   "station": "平塚（JR東海道線）からバス「美術館入口」",
-   "lines": [
-    "JR"
-   ],
-   "target": "誰でも観覧無料（2027/1/1から改修で休館の予定）",
-   "targets": [
-    "all"
-   ],
-   "apply": "不要",
-   "source": "https://www.city.hiratsuka.kanagawa.jp/art-muse/20162006_00060.html",
-   "verified": "2026-12-03"
   },
   {
    "id": "tokyo-2026-10-06-273",
@@ -4889,29 +4868,6 @@
    ],
    "apply": "不要",
    "source": "https://www.regasu-shinjuku.or.jp/rekihaku/guidance/91/",
-   "verified": "2026-11-26"
-  },
-  {
-   "id": "tokyo-2026-10-06-277",
-   "city": "tokyo",
-   "kind": "date",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "area": "西",
-   "name": "東京富士美術館（土曜は小中学生無料）",
-   "place": "八王子市",
-   "station": "八王子（JR）・京王八王子からバス",
-   "lines": [
-    "京王",
-    "JR"
-   ],
-   "target": "小学生・中学生は入館無料（展覧会は12/27まで）",
-   "targets": [
-    "all",
-    "child"
-   ],
-   "apply": "不要",
-   "source": "https://www.fujibi.or.jp/visit/admission/",
    "verified": "2026-11-26"
   },
   {
@@ -5512,7 +5468,7 @@
    ],
    "apply": "不要",
    "source": "https://www.taromuseum.jp/event/%e7%84%a1%e6%96%99%e3%83%9f%e3%83%8b%e4%bc%81%e7%94%bb%e3%80%8c%e3%81%a1%e3%82%87%e3%81%93%e3%81%a3%e3%81%a8taro-%e5%a4%aa%e9%83%8e%e3%81%ae%e6%97%85%e3%80%8d",
-   "verified": "2026-12-03"
+   "verified": "2026-12-10"
   },
   {
    "id": "tokyo-2026-10-06-308",
@@ -5597,6 +5553,198 @@
    "apply": "2営業日前まで・先着",
    "source": "https://www.cas.go.jp/jp/ryodo/tenjikan/event/tour_20270106.html",
    "verified": "2026-12-03"
+  },
+  {
+   "id": "tokyo-2026-10-06-312",
+   "city": "tokyo",
+   "kind": "date",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "area": "都心",
+   "name": "皇居 新年一般参賀（参入9:30〜14:10・お出ましはおおむね5回）",
+   "place": "千代田区",
+   "station": "二重橋前・東京",
+   "lines": [],
+   "target": "どなたでも（ふだん入れない宮殿東庭・参入は皇居正門から）",
+   "targets": [
+    "all"
+   ],
+   "apply": "申込み不要・手荷物検査あり（受付は14時ごろまで）",
+   "source": "https://www.kunaicho.go.jp/event/sanga/sanga01.html",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "tokyo-2026-10-06-313",
+   "city": "tokyo",
+   "kind": "date",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "area": "都心",
+   "name": "東京都写真美術館「TOPのお正月2027」（2階・3階の展示室が観覧無料）",
+   "place": "目黒区",
+   "station": "恵比寿",
+   "lines": [],
+   "target": "どなたでも 2階・3階の展示室（日本の新進作家vol.23／デュエット）が無料",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要（無料上映は当日1階で座席指定券）",
+   "source": "https://topmuseum.jp/news/13861/",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "tokyo-2026-10-06-314",
+   "city": "tokyo",
+   "kind": "date",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "area": "東",
+   "name": "東京都現代美術館 お正月開館（MOTコレクション展が無料）",
+   "place": "江東区",
+   "station": "清澄白河",
+   "lines": [],
+   "target": "どなたでも MOTコレクション展の観覧料が無料（1/4は休館）",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://www.mot-art-museum.jp/news/2026/11/20261112180508/",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "tokyo-2026-10-06-315",
+   "city": "tokyo",
+   "kind": "date",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "area": "東",
+   "name": "江戸東京博物館 お正月開館（常設展示室が無料）",
+   "place": "墨田区",
+   "station": "両国",
+   "lines": [],
+   "target": "どなたでも 常設展示室が無料（特別展は対象外・12/25〜1/1は休館）",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://www.edo-tokyo-museum.or.jp/news/news-new-year-2026-2027.html",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "tokyo-2026-10-06-316",
+   "city": "tokyo",
+   "kind": "date",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "area": "西",
+   "name": "江戸東京たてもの園「たてもの園でお正月」（観覧無料・太神楽・餅つき・羽根つき）",
+   "place": "小金井市",
+   "station": "武蔵小金井・東小金井からバス",
+   "lines": [],
+   "target": "どなたでも観覧無料",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://www.tatemonoen.jp/event/page/2027_newyear.php",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "tokyo-2026-10-06-317",
+   "city": "tokyo",
+   "kind": "date",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "area": "北東",
+   "name": "向島百花園 福禄寿尊堂のエリア（隅田川七福神めぐり・このエリアだけ入園無料）",
+   "place": "墨田区",
+   "station": "東向島",
+   "lines": [],
+   "target": "福禄寿尊堂のエリアだけ入園無料（園のほかの所は1/4から開園）",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026112505",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "tokyo-2026-10-06-318",
+   "city": "tokyo",
+   "kind": "date",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "area": "北東",
+   "name": "埼玉県立歴史と民俗の博物館「博物館でお正月」（正月遊び体験・賀詞の展示ほか）",
+   "place": "さいたま市大宮区",
+   "station": "大宮公園（東武アーバンパークライン）・大宮（駅は公式で未確認）",
+   "lines": [
+    "東武"
+   ],
+   "target": "中学生以下は無料（一般300円の常設展観覧料が要る展示とイベントあり）",
+   "targets": [
+    "child"
+   ],
+   "apply": "不要（一部の体験は当日窓口）",
+   "source": "https://www.pref.saitama.lg.jp/g2209/library-info/202701_syougatu.html",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "tokyo-2026-10-06-319",
+   "city": "tokyo",
+   "kind": "always",
+   "start": null,
+   "end": null,
+   "area": "南西",
+   "name": "川崎市夢見ヶ崎動物公園",
+   "place": "川崎市幸区",
+   "station": "新川崎（徒歩約15分）・鹿島田（徒歩約20分）",
+   "lines": [],
+   "target": "いつでも入園無料（年中無休・9〜16時）",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://www.city.kawasaki.jp/shisei/category/288-7-22-4-0-0-0-0-0-0.html",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "tokyo-2026-10-06-320",
+   "city": "tokyo",
+   "kind": "always",
+   "start": null,
+   "end": null,
+   "area": "北東",
+   "name": "大宮公園小動物園",
+   "place": "さいたま市大宮区",
+   "station": "大宮（駅は公式で未確認）",
+   "lines": [],
+   "target": "いつでも入園無料（10〜16時・月曜と12/29〜31は休園）",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://www.pref.saitama.lg.jp/omiya-park/shisetsu.html",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "tokyo-2026-10-06-321",
+   "city": "tokyo",
+   "kind": "always",
+   "start": null,
+   "end": null,
+   "area": "北東",
+   "name": "さいたま市立博物館",
+   "place": "さいたま市大宮区",
+   "station": "大宮 東口から徒歩15分",
+   "lines": [],
+   "target": "いつでも入館無料（12/28〜1/4は休館）",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://www.city.saitama.lg.jp/004/005/004/005/008/002/p009551.html",
+   "verified": "2026-12-10"
   },
   {
    "id": "kansai-2026-10-07-0",
@@ -5743,7 +5891,7 @@
    ],
    "apply": "不要",
    "source": "https://www.osakacastle.net/guide/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-7",
@@ -5765,7 +5913,7 @@
    ],
    "apply": "不要",
    "source": "https://www.osaka-art-museum.jp/information",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-8",
@@ -5807,7 +5955,7 @@
    ],
    "apply": "不要",
    "source": "https://www.pref.osaka.lg.jp/o040080/otemaemachi/seicyou-koukai/index.html",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-10",
@@ -6419,7 +6567,7 @@
    ],
    "apply": "不要",
    "source": "https://www.pref.osaka.lg.jp/hodo/fumin/o070080/prs_51250.html",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-40",
@@ -6440,7 +6588,7 @@
    ],
    "apply": "不要",
    "source": "https://www.pref.osaka.lg.jp/hodo/fumin/o070080/prs_51250.html",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-42",
@@ -7620,7 +7768,7 @@
    ],
    "apply": "不要",
    "source": "https://www.city.ibaraki.osaka.jp/kikou/kyoikuiinkaikyoikusoumu/rekibun/rekishibunkazai_jigyou/bunkazai_sihryoukan/1445324015533.html",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-105",
@@ -7779,13 +7927,13 @@
    "lines": [
     "京阪"
    ],
-   "target": "入場無料・11時〜18時（休館は館の公式サイトでは日曜・月曜・年末年始＝来週は11/30（月）と12/6（日）が休み。11/23（月祝）は開館で11/24休館・12/11〜26は20時まで）",
+   "target": "入場無料・11時〜18時（休館は館の公式サイトでは日曜・月曜・年末年始＝来週は12/14（月）と12/20（日）が休み。12/11〜23は20時まで）",
    "targets": [
     "all"
    ],
    "apply": "記載なし",
    "source": "https://artarea-b1.jp/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-113",
@@ -7908,7 +8056,7 @@
    ],
    "apply": "申込み不要",
    "source": "https://www.pref.osaka.lg.jp/hodo/fumin/o150010010/prs_51166.html",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-120",
@@ -7971,7 +8119,7 @@
    ],
    "apply": "記載なし",
    "source": "https://www.pref.osaka.lg.jp/hodo/fumin/o070080/prs_51258.html",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-123",
@@ -8137,7 +8285,7 @@
    ],
    "apply": "不要",
    "source": "https://www.pref.osaka.lg.jp/documents/141872/syousaisiryou.pdf",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-131",
@@ -8158,7 +8306,7 @@
    ],
    "apply": "要申込み（電話・メール・府の行政オンライン）・12/18（金）17時締切",
    "source": "https://www.pref.osaka.lg.jp/moyo/o070100/000162.html",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-132",
@@ -8180,7 +8328,7 @@
    ],
    "apply": "不要",
    "source": "https://www.pref.osaka.lg.jp/moyo/o180190/000047.html",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-134",
@@ -8202,7 +8350,7 @@
    ],
    "apply": "不要",
    "source": "https://www.pref.osaka.lg.jp/documents/141872/syousaisiryou.pdf",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-135",
@@ -8224,7 +8372,7 @@
    ],
    "apply": "不要",
    "source": "https://www.pref.osaka.lg.jp/documents/141872/syousaisiryou.pdf",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-136",
@@ -8287,7 +8435,7 @@
    ],
    "apply": "電話・メール・府の行政オンライン・12/18（金）17時締切・先着順",
    "source": "https://www.pref.osaka.lg.jp/moyo/o070100/000162.html",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-139",
@@ -8391,7 +8539,7 @@
    ],
    "apply": "不要",
    "source": "https://hikari-kyoen.com/area/program19/",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-144",
@@ -8401,7 +8549,7 @@
    "end": "2027-01-17",
    "area": "南",
    "name": "金剛きらめきイルミネーション2026（17時〜22時）",
-   "place": "富田林市（ふれあい大通り・こんGO!パーク・金剛中央公園・推定）",
+   "place": "富田林市（ふれあい大通り・こんGO!パーク・金剛中央公園）",
    "station": "南海高野線 金剛 東出口",
    "lines": [
     "南海"
@@ -8412,7 +8560,7 @@
    ],
    "apply": "不要",
    "source": "https://hikari-kyoen.com/area/program22/",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-145",
@@ -8434,7 +8582,7 @@
    ],
    "apply": "不要",
    "source": "https://hikari-kyoen.com/area/program18/",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-146",
@@ -8455,7 +8603,7 @@
    ],
    "apply": "不要",
    "source": "https://hikari-kyoen.com/area/program16/",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-151",
@@ -8478,6 +8626,126 @@
    "apply": "不要",
    "source": "https://chikatsu-asuka.jp/guide/",
    "verified": "2026-12-04"
+  },
+  {
+   "id": "kansai-2026-10-07-152",
+   "city": "kansai",
+   "kind": "date",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "area": "都心",
+   "name": "北御堂（本願寺津村別院）除夜会・除夜の鐘（22時開門・22時15分から鐘つき整理券を先着500名に配布・23時除夜会・23時45分から鐘つき・翌1時入場終了）",
+   "place": "大阪市中央区",
+   "station": "Osaka Metro御堂筋線 本町 2号出口すぐ",
+   "lines": [],
+   "target": "無料（整理券が無くても時間の許す限り鐘をつける・ついた人に記念品・光の饗宴の境内ライトアップあり）",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要（整理券は当日先着）",
+   "source": "https://www.kitamido.or.jp/news/9337/",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "kansai-2026-10-07-153",
+   "city": "kansai",
+   "kind": "date",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "area": "都心",
+   "name": "北御堂（本願寺津村別院）元旦会（6時から4階本堂で正信念仏偈のおつとめ・参拝者に記念の法語印）",
+   "place": "大阪市中央区",
+   "station": "Osaka Metro御堂筋線 本町 2号出口すぐ",
+   "lines": [],
+   "target": "料金記載なし",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://www.kitamido.or.jp/news/9337/",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "kansai-2026-10-07-154",
+   "city": "kansai",
+   "kind": "date",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "area": "都心",
+   "name": "南御堂（難波別院）除夜の鐘・修正会（12/31は22時から鐘つき・1/1は0時に鐘楼堂前で年始のあいさつ・0時30分から本堂で修正会・1時30分ごろ終了・花手水の展示と振る舞い酒の無料接待）",
+   "place": "大阪市中央区",
+   "station": "Osaka Metro御堂筋線 本町（推定）",
+   "lines": [],
+   "target": "料金記載なし（振る舞い酒は無料接待と明記）",
+   "targets": [
+    "all"
+   ],
+   "apply": "記載なし",
+   "source": "https://minamimido.jp/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e9%99%a4%e5%a4%9c%e3%81%ae%e9%90%98%e3%83%bb%e4%bf%ae%e6%ad%a3%e4%bc%9a%e3%81%ae%e3%81%8a%e3%81%97%e3%82%89%e3%81%9b/",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "kansai-2026-10-07-155",
+   "city": "kansai",
+   "kind": "date",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "area": "都心",
+   "name": "【締切】大阪府議会 議場一般見学 第6回（12/22（火）14時〜14時45分・定員15名）",
+   "place": "大阪市中央区（大阪府庁本館2階）",
+   "station": "Osaka Metro 谷町四丁目・京阪 天満橋",
+   "lines": [
+    "京阪"
+   ],
+   "target": "参加無料・先着15名（小学生以上は申込みが要る・未就学児は保護者1名につき3名まで同伴可）",
+   "targets": [
+    "child"
+   ],
+   "apply": "インターネット申込み・令和8年12月8日14時〜12月22日0時00分・定員に達したら締切・1人1予約",
+   "source": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/gijyokengaku/index.html",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "kansai-2026-10-07-156",
+   "city": "kansai",
+   "kind": "date",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "area": "都心",
+   "name": "大阪府議会 議場一般見学 第6回（14時〜14時45分・受付13時50分〜14時15分）",
+   "place": "大阪市中央区（大阪府庁本館2階）",
+   "station": "Osaka Metro 谷町四丁目・京阪 天満橋",
+   "lines": [
+    "京阪"
+   ],
+   "target": "参加無料・申込んだ先着15名だけ（議会の日程で中止の場合あり）",
+   "targets": [
+    "all"
+   ],
+   "apply": "インターネット申込み・12/22 0時締切・先着順",
+   "source": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/gijyokengaku/index.html",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "kansai-2026-10-07-157",
+   "city": "kansai",
+   "kind": "always",
+   "start": null,
+   "end": null,
+   "area": "北",
+   "name": "箕面市立郷土資料館",
+   "place": "箕面市",
+   "station": "北大阪急行線 箕面船場阪大前 西へ徒歩8分",
+   "lines": [
+    "阪急"
+   ],
+   "target": "誰でもいつでも入館無料（10時〜17時・月曜休館で祝休日なら開館して翌平日休館・12/29〜1/3休館）",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://www.city.minoh.lg.jp/kyoudo/kikakutenji.html",
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-0",
@@ -8541,7 +8809,7 @@
    ],
    "apply": "記載なし",
    "source": "https://www.momak.go.jp/Japanese/guide/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-3",
@@ -10350,7 +10618,7 @@
    ],
    "apply": "不要",
    "source": "https://itami-im.jp/exhibitions/2026itamiinternationalcraft/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-97",
@@ -10902,7 +11170,7 @@
    ],
    "apply": "不要",
    "source": "https://www.kyoto-station-building.co.jp/news/%e4%ba%ac%e9%83%bd%e9%a7%85%e3%83%93%e3%83%ab%e3%81%ab%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%84%e3%83%aa%e3%83%bc%e3%81%a8%e3%82%b5%e3%83%b3%e3%82%bf%e3%82%af%e3%83%ad%e3%83%bc%e3%82%b9/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-127",
@@ -10946,7 +11214,7 @@
    ],
    "apply": "不要（記載なし）",
    "source": "https://www.city.kobe.lg.jp/a44800/556042439092.html",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-129",
@@ -10968,7 +11236,7 @@
    ],
    "apply": "予約不要",
    "source": "https://www.city.wakayama.wakayama.jp/kankou/1010182/1065599.html",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-130",
@@ -10990,7 +11258,7 @@
    ],
    "apply": "不要（記載なし）",
    "source": "https://keyaki-light-parade.jp/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-131",
@@ -11071,13 +11339,13 @@
    "lines": [
     "JR"
    ],
-   "target": "沿道の見物は料金記載なし（有料の観覧席は1席2000円で募集終了・観覧席も10時30分までは無料開放で先着順）",
+   "target": "沿道の見物は料金記載なし（有料の観覧席は1席2000円で募集終了）",
    "targets": [
     "all"
    ],
    "apply": "不要（観覧席の募集は終了）",
    "source": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai123.html",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-136",
@@ -11098,7 +11366,7 @@
    ],
    "apply": "不要",
    "source": "https://www.narahaku.go.jp/exhibition/special/feature_exhibition/202612_on-matsuri/",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-137",
@@ -11119,7 +11387,7 @@
    ],
    "apply": "不要",
    "source": "https://ja.kyoto.travel/event/single.php?event_id=3806",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-138",
@@ -11140,7 +11408,7 @@
    ],
    "apply": "受付11/25（水）10時〜12/15（火）17時・当選は12/22までにメール",
    "source": "https://www.city.kyoto.lg.jp/sankan/page/0000360158.html",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-139",
@@ -11372,7 +11640,7 @@
    ],
    "apply": "不要（記載なし）",
    "source": "https://happyell.co.jp/event/kobe-meriken-christmas2026",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-150",
@@ -11393,7 +11661,7 @@
    ],
    "apply": "申込期限 令和8年12月18日（金）・申込フォーム／FAX／メール",
    "source": "https://www.pref.kyoto.jp/chiikisousei/rekishi-tour4.html",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "kansai-2026-10-07-151",
@@ -11480,6 +11748,220 @@
    "verified": "2026-12-04"
   },
   {
+   "id": "kansai-2026-10-07-155",
+   "city": "kansai",
+   "kind": "date",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "area": "北東",
+   "name": "八坂神社 をけら詣り（15時 大祓式・19時 除夜祭のあと をけら灯籠の火を夜通し焚く・火縄に移して持ち帰れる）",
+   "place": "京都市東山区",
+   "station": "市バス206 祇園 すぐ・京阪 祇園四条（推定）",
+   "lines": [
+    "京阪",
+    "市バス"
+   ],
+   "target": "料金記載なし",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://ja.kyoto.travel/event/single.php?event_id=5148",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "kansai-2026-10-07-156",
+   "city": "kansai",
+   "kind": "date",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "area": "北東",
+   "name": "平等院 除夜の鐘（23時45分〜1時ごろ）",
+   "place": "宇治市",
+   "station": "京阪宇治線 宇治・JR奈良線 宇治（推定）",
+   "lines": [
+    "JR奈良線",
+    "京阪"
+   ],
+   "target": "拝観料無料（庭園・鳳凰堂などの通常の拝観はできない）",
+   "targets": [
+    "all"
+   ],
+   "apply": "記載なし",
+   "source": "https://ja.kyoto.travel/event/single.php?event_id=7062",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "kansai-2026-10-07-157",
+   "city": "kansai",
+   "kind": "date",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "area": "東",
+   "name": "東大寺 大仏殿 元日の無料参拝（0時〜8時・中門から入り観相窓が開く）と除夜の鐘（0時から・整理券は12/31の22時30分ごろから配布・8人ほどずつ先着順・約800人）",
+   "place": "奈良市",
+   "station": "近鉄奈良線 近鉄奈良（推定）",
+   "lines": [
+    "近鉄"
+   ],
+   "target": "大仏殿は0時〜8時が参拝無料（8時からは通常の拝観料）・鐘つきの料金記載なし",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要（鐘つきは当日の整理券）",
+   "source": "https://www.todaiji.or.jp/ritual-261204/",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "kansai-2026-10-07-158",
+   "city": "kansai",
+   "kind": "date",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "area": "北東",
+   "name": "千本釈迦堂 釿始め（10時〜11時30分ごろ・古式の衣装の宮大工が京木遣の音頭の中で一年の安全を祈る）",
+   "place": "京都市上京区",
+   "station": "市バス50 上七軒",
+   "lines": [
+    "市バス"
+   ],
+   "target": "料金記載なし",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://ja.kyoto.travel/event/single.php?event_id=7434",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "kansai-2026-10-07-159",
+   "city": "kansai",
+   "kind": "date",
+   "start": "2027-01-02",
+   "end": "2027-01-04",
+   "area": "北東",
+   "name": "北野天満宮 筆始祭・天満書（2日9時 筆始祭・2日10時〜15時 神前で書き初め・3日9時 元始祭・3日13時 狂言奉納の予定）",
+   "place": "京都市上京区",
+   "station": "市バス50 北野天満宮前",
+   "lines": [
+    "市バス"
+   ],
+   "target": "料金記載なし（梅の枝「思いのまま」は初穂料1000円）",
+   "targets": [
+    "all"
+   ],
+   "apply": "記載なし",
+   "source": "https://ja.kyoto.travel/event/single.php?event_id=2525",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "kansai-2026-10-07-160",
+   "city": "kansai",
+   "kind": "date",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "area": "北東",
+   "name": "八坂神社 初能奉納（9時から能舞台で「翁」と仕舞）",
+   "place": "京都市東山区",
+   "station": "市バス206 祇園 すぐ",
+   "lines": [
+    "市バス"
+   ],
+   "target": "無料",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://ja.kyoto.travel/event/single.php?event_id=4402",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "kansai-2026-10-07-161",
+   "city": "kansai",
+   "kind": "date",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "area": "北東",
+   "name": "八坂神社 かるた始め式（13時から・十二単のかるた姫や平安装束の人がかるたを取る）",
+   "place": "京都市東山区",
+   "station": "市バス206 祇園 すぐ",
+   "lines": [
+    "市バス"
+   ],
+   "target": "料金記載なし",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://ja.kyoto.travel/event/single.php?event_id=4401",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "kansai-2026-10-07-162",
+   "city": "kansai",
+   "kind": "date",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "area": "西",
+   "name": "湊川神社 令和9年 初詣（1/1 0時に初太鼓・7時 歳旦祭・2日9時 初日供祭・3日10時 元始祭・12/31は朝6時から夜通し開門）",
+   "place": "神戸市中央区",
+   "station": "阪急・阪神・山陽 高速神戸",
+   "lines": [
+    "阪急",
+    "阪神",
+    "山陽"
+   ],
+   "target": "料金記載なし（0時の一番祈祷は初穂料1万5千円で別）",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://www.minatogawajinja.or.jp/event/8055/",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "kansai-2026-10-07-163",
+   "city": "kansai",
+   "kind": "always",
+   "start": null,
+   "end": null,
+   "area": "西",
+   "name": "尼崎市立歴史博物館（誰でもいつでも入館無料）",
+   "place": "尼崎市",
+   "station": "阪神本線 尼崎 南口から南東へ徒歩約10分",
+   "lines": [
+    "阪神"
+   ],
+   "target": "誰でもいつでも入館無料（特別な催しは有料の場合あり・9時〜17時で入館は16時30分まで・月曜休館で祝日なら直後の平日・12/29〜1/3休館）",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://www.city.amagasaki.hyogo.jp/manabu/bunkazai_0/1037406/1034949.html",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "kansai-2026-10-07-164",
+   "city": "kansai",
+   "kind": "always",
+   "start": null,
+   "end": null,
+   "area": "西",
+   "name": "西宮市立郷土資料館（誰でもいつでも観覧無料）",
+   "place": "西宮市",
+   "station": "阪神本線 香櫨園 南へ徒歩約6分",
+   "lines": [
+    "阪神"
+   ],
+   "target": "誰でもいつでも観覧無料（10時〜17時で入館は16時30分まで・毎週月曜と12/29〜1/4休館・展示替えの臨時休館あり・駐車場なし）",
+   "targets": [
+    "all"
+   ],
+   "apply": "不要",
+   "source": "https://www.nishi.or.jp/access/hakubutsukan/kyodoshirokan/kyodo-access.html",
+   "verified": "2026-12-11"
+  },
+  {
    "id": "nagoya-2026-10-07-0",
    "city": "nagoya",
    "kind": "date",
@@ -11541,7 +12023,7 @@
    ],
    "apply": "不要",
    "source": "https://www.nagoya-info.jp/event/detail/1425/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-3",
@@ -12644,7 +13126,7 @@
    ],
    "apply": "不要",
    "source": "https://www.city.inuyama.aichi.jp/kurashi/bunka/1001052/1003569/1003577.html",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-71",
@@ -13045,7 +13527,7 @@
    ],
    "apply": "不要",
    "source": "https://www.nagoya-info.jp/event/detail/731/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-93",
@@ -13497,7 +13979,7 @@
    ],
    "apply": "記載なし",
    "source": "https://www.pref.gifu.lg.jp/site/pressrelease/521549.html",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-121",
@@ -13644,7 +14126,7 @@
    "city": "nagoya",
    "kind": "date",
    "start": "2026-11-21",
-   "end": "2026-12-30",
+   "end": "2027-01-03",
    "area": "北",
    "name": "138ウィンターイルミ2026（園内約12か所・12/5 17時の海洋ごみ楽器ゴミンゾク演奏会も無料）",
    "place": "一宮市（138タワーパーク）",
@@ -13652,13 +14134,13 @@
    "lines": [
     "JR"
    ],
-   "target": "イルミネーション観覧無料・17時〜21時・1/2と1/3も点灯・タワー展望階は有料",
+   "target": "イルミネーション観覧無料・17時〜21時・1/2と1/3も点灯・タワー展望階は有料・12/31と1/1は休園で点灯なし・1/2と1/3は再点灯",
    "targets": [
     "all"
    ],
    "apply": "不要（記載なし）",
    "source": "https://www.kisosansenkoen.jp/~tower138/m138event_christmas.html",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-132",
@@ -13680,7 +14162,7 @@
    ],
    "apply": "記載なし",
    "source": "https://aichinow.pref.aichi.jp/spots/detail/3749/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-135",
@@ -13701,7 +14183,7 @@
    ],
    "apply": "記載なし",
    "source": "https://www.nagoya-info.jp/event/detail/1441/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-136",
@@ -13830,7 +14312,7 @@
    ],
    "apply": "記載なし",
    "source": "https://www.gifucvb.or.jp/event/detail_winter.php?eid=00100&calendar_keisai=1",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-143",
@@ -13852,7 +14334,7 @@
    ],
    "apply": "記載なし",
    "source": "https://aichinow.pref.aichi.jp/events/detail/1834/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-144",
@@ -13874,7 +14356,7 @@
    ],
    "apply": "不要",
    "source": "https://www.city.ichinomiya.aichi.jp/katsuryokusouzou/hakubutsukan/1044204/1076706.html",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-145",
@@ -13887,35 +14369,13 @@
    "place": "関市（岐阜県博物館 マイ・ミュージアム棟2階）",
    "station": "記載なし",
    "lines": [],
-   "target": "展示は無料（本館に入るときは入館料・一般370円・高校生以下無料）・9:30〜16:30（入館16:00まで）・月曜休館（1/11は開館）・12/29〜1/3休館",
+   "target": "展示は無料（本館に入るときは入館料・一般370円・高校生以下無料）・9:30〜16:30（入館16:00まで）・月曜休館（1/11は開館）・12/28〜1/4休館",
    "targets": [
     "child"
    ],
    "apply": "不要（記載なし）",
    "source": "https://www.pref.gifu.lg.jp/site/pressrelease/525662.html",
-   "verified": "2026-12-04"
-  },
-  {
-   "id": "nagoya-2026-10-07-146",
-   "city": "nagoya",
-   "kind": "date",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "area": "北",
-   "name": "岐阜市歴史博物館 町探検「文学碑をめぐる」（9:00〜正午・先着30名）",
-   "place": "岐阜市（集合は岐阜市歴史博物館）",
-   "station": "JR岐阜・名鉄岐阜から岐阜バス「岐阜公園・岐阜城」徒歩3〜5分（既存の行の博物館と同じ）",
-   "lines": [
-    "名鉄",
-    "JR"
-   ],
-   "target": "受講料無料・先着30名",
-   "targets": [
-    "all"
-   ],
-   "apply": "要申込み（申込フォームか電話・9/7から受付・締切12/11 17:00・定員になり次第締切）",
-   "source": "https://www.rekihaku.gifu.gifu.jp/lecture-list/%E7%94%BA%E6%8E%A2%E6%A4%9C%E3%80%8C%E6%96%87%E5%AD%A6%E7%A2%91%E3%82%92%E3%82%81%E3%81%90%E3%82%8B%E3%80%8D/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-147",
@@ -13958,7 +14418,7 @@
    ],
    "apply": "記載なし",
    "source": "https://www.nagoya-info.jp/event/detail/926/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-149",
@@ -13979,7 +14439,7 @@
    ],
    "apply": "記載なし",
    "source": "https://www.nagoya-info.jp/event/detail/1116/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-150",
@@ -13998,7 +14458,7 @@
    ],
    "apply": "記載なし",
    "source": "https://www.nagoya-info.jp/event/detail/70/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-151",
@@ -14019,7 +14479,7 @@
    ],
    "apply": "不要（記載なし）",
    "source": "https://www.town.aichi-higashiura.lg.jp/soshiki/kankokoryu/kyodokanko/ibento/16407.html",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-152",
@@ -14181,7 +14641,7 @@
    ],
    "apply": "記載なし",
    "source": "https://www.kankou-gifu.jp/event/detail_1280.html",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-162",
@@ -14202,7 +14662,7 @@
    ],
    "apply": "記載なし",
    "source": "https://aichinow.pref.aichi.jp/events/detail/1895/",
-   "verified": "2026-12-04"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-163",
@@ -14343,7 +14803,7 @@
    ],
    "apply": "不要",
    "source": "https://www.city.gifu.lg.jp/kankoubunka/kagakukan/1005487/1039983.html",
-   "verified": "2026-11-27"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-171",
@@ -14362,7 +14822,7 @@
    ],
    "apply": "申込み記載なし",
    "source": "https://www.meitetsu.co.jp/info/1289397_8009.html",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-173",
@@ -14400,7 +14860,7 @@
    ],
    "apply": "申込み不要",
    "source": "https://aichinow.pref.aichi.jp/events/detail/1880/",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-175",
@@ -14413,13 +14873,13 @@
    "place": "名古屋市港区",
    "station": "名古屋港",
    "lines": [],
-   "target": "入場無料（乗り物は有料）",
+   "target": "入場無料（乗り物は有料）・月曜定休（祝日なら翌平日）",
    "targets": [
     "all"
    ],
    "apply": "申込み不要",
    "source": "https://aichinow.pref.aichi.jp/events/detail/1824/",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-176",
@@ -14438,7 +14898,7 @@
    ],
    "apply": "受付〜12/18（ウェブまたは往復はがき・当日消印有効）・応募多数なら抽選",
    "source": "https://www.city.nagoya.jp/houdou/3003942/3003950/3006280.html",
-   "verified": "2026-10-07"
+   "verified": "2026-12-11"
   },
   {
    "id": "nagoya-2026-10-07-177",
@@ -14572,6 +15032,285 @@
    "apply": "申込み不要",
    "source": "https://aichinow.pref.aichi.jp/spots/detail/2894/",
    "verified": "2026-12-04"
+  },
+  {
+   "id": "nagoya-2026-10-07-185",
+   "city": "nagoya",
+   "kind": "date",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "area": "北",
+   "name": "真清田神社 大鏡餅奉納 奉告祭（約300kg・五俵分の大鏡餅と野菜船を本殿へ奉納・11時〜予定）",
+   "place": "一宮市",
+   "station": "名鉄 一宮・JR 尾張一宮 徒歩8分",
+   "lines": [
+    "名鉄",
+    "JR"
+   ],
+   "target": "料金記載なし（境内での奉納行事）",
+   "targets": [
+    "all"
+   ],
+   "apply": "申込み不要（記載なし）",
+   "source": "https://aichinow.pref.aichi.jp/events/detail/2454/",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "nagoya-2026-10-07-186",
+   "city": "nagoya",
+   "kind": "date",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "area": "北",
+   "name": "真清田神社 大祓式（本殿東側の斎庭・14時〜・人形で身を撫でて年の穢れを祓う）",
+   "place": "一宮市",
+   "station": "名鉄 一宮・JR 尾張一宮 徒歩8分",
+   "lines": [
+    "名鉄",
+    "JR"
+   ],
+   "target": "料金記載なし",
+   "targets": [
+    "all"
+   ],
+   "apply": "申込み不要（記載なし）",
+   "source": "https://aichinow.pref.aichi.jp/events/detail/2455/",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "nagoya-2026-10-07-187",
+   "city": "nagoya",
+   "kind": "date",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "area": "北",
+   "name": "真清田神社 若水祭（元日0時の時報と同時に神水舎の若水を本殿へ供える）",
+   "place": "一宮市",
+   "station": "名鉄 一宮・JR 尾張一宮 徒歩8分",
+   "lines": [
+    "名鉄",
+    "JR"
+   ],
+   "target": "料金記載なし",
+   "targets": [
+    "all"
+   ],
+   "apply": "申込み不要（記載なし）",
+   "source": "https://aichinow.pref.aichi.jp/events/detail/2456/",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "nagoya-2026-10-07-189",
+   "city": "nagoya",
+   "kind": "date",
+   "start": "2026-11-28",
+   "end": "2027-01-03",
+   "area": "西",
+   "name": "イルミネーションフェスタ in あま 2026（テーマ「ようこそ宇宙へ！！」・17〜22時）",
+   "place": "あま市（美和文化会館・文化の杜）",
+   "station": "名鉄津島線 木田 徒歩約15分",
+   "lines": [
+    "名鉄"
+   ],
+   "target": "料金記載なし（屋外のイルミネーション）",
+   "targets": [
+    "all"
+   ],
+   "apply": "申込み不要（記載なし）",
+   "source": "https://aichinow.pref.aichi.jp/events/detail/1835/",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "nagoya-2026-10-07-190",
+   "city": "nagoya",
+   "kind": "date",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "area": "都心",
+   "name": "名古屋城初開門（名古屋城冬まつり・正門付近で尾張万歳・名古屋おもてなし武将隊・PSJあいち戦国姫隊など・9時〜）",
+   "place": "名古屋市中区",
+   "station": "地下鉄名城線 名古屋城（7番出口 徒歩5分）",
+   "lines": [
+    "地下鉄名城線"
+   ],
+   "target": "料金記載なし（城内は観覧料が要る・中学生以下は無料）",
+   "targets": [
+    "child"
+   ],
+   "apply": "申込み不要（記載なし）",
+   "source": "https://www.city.nagoya.jp/houdou/3003942/3003950/3006416.html",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "nagoya-2026-10-07-191",
+   "city": "nagoya",
+   "kind": "date",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "area": "南",
+   "name": "尾張万歳新春奉納公演（尾張八幡神社境内・10時30分〜11時と14時〜14時30分・雨天中止）",
+   "place": "知多市",
+   "station": "名鉄常滑線 寺本 徒歩約8分",
+   "lines": [
+    "名鉄"
+   ],
+   "target": "料金記載なし",
+   "targets": [
+    "all"
+   ],
+   "apply": "申込み不要（記載なし）",
+   "source": "https://aichinow.pref.aichi.jp/events/detail/1969/",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "nagoya-2026-10-07-192",
+   "city": "nagoya",
+   "kind": "date",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "area": "南東",
+   "name": "西尾のてんてこ祭（熱池八幡社・赤装束の厄男の行列と藁灰まき）",
+   "place": "西尾市",
+   "station": "名鉄西尾線 福地 徒歩約13分",
+   "lines": [
+    "名鉄"
+   ],
+   "target": "料金記載なし",
+   "targets": [
+    "all"
+   ],
+   "apply": "申込み不要（記載なし）",
+   "source": "https://aichinow.pref.aichi.jp/events/detail/1103/",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "nagoya-2026-10-07-193",
+   "city": "nagoya",
+   "kind": "date",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "area": "南東",
+   "name": "砥鹿神社 田遊祭（里宮境内・14時30分〜・田打ちから収穫までを演じる予祝の神事）",
+   "place": "豊川市",
+   "station": "JR飯田線 三河一宮 徒歩約5分",
+   "lines": [
+    "JR"
+   ],
+   "target": "料金記載なし",
+   "targets": [
+    "all"
+   ],
+   "apply": "申込み不要（記載なし）",
+   "source": "https://aichinow.pref.aichi.jp/events/detail/1914/",
+   "verified": "2026-10-07"
+  },
+  {
+   "id": "nagoya-2026-10-07-194",
+   "city": "nagoya",
+   "kind": "always",
+   "start": null,
+   "end": null,
+   "area": "北",
+   "name": "岐阜市科学館（常設展示とプラネタリウム）",
+   "place": "岐阜市",
+   "station": "JR西岐阜駅（推定）",
+   "lines": [
+    "JR"
+   ],
+   "target": "岐阜市内に住む70歳以上と岐阜市内に住む中学生以下は観覧無料（70歳以上はシルバーカード・運転免許証などで住所の確認あり・夏の特別展は有料）",
+   "targets": [
+    "all",
+    "child",
+    "senior"
+   ],
+   "apply": "申込み不要",
+   "source": "https://www.city.gifu.lg.jp/kankoubunka/kagakukan/1005487/1020101.html",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "nagoya-2026-10-07-195",
+   "city": "nagoya",
+   "kind": "always",
+   "start": null,
+   "end": null,
+   "area": "北",
+   "name": "小牧山歴史館・れきしるこまき（常設展示室）",
+   "place": "小牧市",
+   "station": "名鉄小牧線 小牧 徒歩25分",
+   "lines": [
+    "名鉄"
+   ],
+   "target": "18歳以下は無料（一般200円・どちらかの入場料で両方に入れる・第3木曜と12/29〜1/3は休館）",
+   "targets": [
+    "all"
+   ],
+   "apply": "申込み不要",
+   "source": "https://aichinow.pref.aichi.jp/spots/detail/24/",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "nagoya-2026-10-07-196",
+   "city": "nagoya",
+   "kind": "always",
+   "start": null,
+   "end": null,
+   "area": "北",
+   "name": "大口町歴史民俗資料館（健康文化センター3階）",
+   "place": "丹羽郡大口町",
+   "station": "名鉄犬山線 柏森からコミュニティバス「健康文化センター」",
+   "lines": [
+    "名鉄"
+   ],
+   "target": "誰でもいつでも入館無料（9〜17時・月火水と年末年始は休館・祝日と企画展中や学校の長期休みの水曜は開館）",
+   "targets": [
+    "all"
+   ],
+   "apply": "申込み不要",
+   "source": "https://aichinow.pref.aichi.jp/spots/detail/4151/",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "nagoya-2026-10-07-197",
+   "city": "nagoya",
+   "kind": "always",
+   "start": null,
+   "end": null,
+   "area": "北",
+   "name": "岐阜県歴史資料館（館内展示・平日のみ）",
+   "place": "岐阜市",
+   "station": "JR岐阜・名鉄岐阜からバス約15分「本町1丁目」徒歩約8分",
+   "lines": [
+    "名鉄",
+    "JR"
+   ],
+   "target": "誰でもいつでも入館無料（月〜金の9時〜16時30分・土日祝と12/29〜1/3は休館・展示はレプリカ）",
+   "targets": [
+    "all"
+   ],
+   "apply": "申込み不要（資料の閲覧だけは事前申請）",
+   "source": "https://www.pref.gifu.lg.jp/kyoiku/bunka/bunka-geijutsu/17768/sisetsu-muryou.html",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "nagoya-2026-10-07-198",
+   "city": "nagoya",
+   "kind": "always",
+   "start": null,
+   "end": null,
+   "area": "西",
+   "name": "蟹江町観光交流センター「祭人」（ユネスコ無形文化遺産・須成祭のVRや映像展示）",
+   "place": "海部郡蟹江町",
+   "station": "JR関西線 蟹江 徒歩約14分",
+   "lines": [
+    "JR"
+   ],
+   "target": "誰でもいつでも入館無料（9〜17時・月曜と12/29〜1/3は休館・レンタサイクルも無料）",
+   "targets": [
+    "all"
+   ],
+   "apply": "申込み不要",
+   "source": "https://aichinow.pref.aichi.jp/spots/detail/2547/",
+   "verified": "2026-12-11"
   }
  ]
 }
